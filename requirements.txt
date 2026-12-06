@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+evaluate
+peft
+bitsandbytes
+sentencepiece
+accelerate
+fastapi
+uvicorn
+pydantic
+numpy
